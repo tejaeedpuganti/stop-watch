@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #111;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+.container {
+  text-align: center;
+}
+
+#display {
+  font-size: 60px;
+  margin: 20px 0;
+  letter-spacing: 3px;
+}
+
+button {
+  padding: 12px 25px;
+  margin: 5px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#start { background: #28a745; }
+#stop { background: #dc3545; }
+#reset { background: #ffc107; }
+
+button:hover {
+  opacity: 0.8;
+}
